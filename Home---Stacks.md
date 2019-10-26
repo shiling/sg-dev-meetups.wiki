@@ -13,6 +13,8 @@ This is a replace clone of Meetup.com building with
 * SPA - (Static later) 
 * Vue.js 
 
+localhost:3000/
+
 
 #### Flow 
 1. Create events 
