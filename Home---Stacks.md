@@ -3,9 +3,15 @@
 This is a replace clone of Meetup.com building with
 
 #### Team 
-LY
-SL
-AG
+
+Frontend 
+S.L 
+L.Y - 
+P.H (coffee boy)
+
+Backend
+Aaron 
+P.H (coffee boy)
 
 
 
