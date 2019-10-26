@@ -15,6 +15,11 @@ This is a replace clone of Meetup.com building with
 
 localhost:3000/
 
+## 1. Style Guide 
+`/style ` Style Guide 
+
+
+
 
 #### Flow 
 1. Create events 
