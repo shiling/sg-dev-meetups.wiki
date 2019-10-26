@@ -27,7 +27,7 @@ localhost:3000/
 
 ## 1. Style Guide 
 `/style ` Style Guide 
-
+- fontawesome icons 
 
 
 
