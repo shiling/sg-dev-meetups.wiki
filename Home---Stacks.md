@@ -2,6 +2,13 @@
 
 This is a replace clone of Meetup.com building with
 
+#### Team 
+LY
+SL
+AG
+
+
+
 #### Backend 
 
 * Express.js 
@@ -14,6 +21,9 @@ This is a replace clone of Meetup.com building with
 * Vue.js 
 
 localhost:3000/
+
+
+
 
 ## 1. Style Guide 
 `/style ` Style Guide 
